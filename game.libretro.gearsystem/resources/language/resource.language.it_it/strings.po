@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.gearsystem\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2023-03-25 03:22i\n"
-"PO-Revision-Date: 2026-08-16 11:16+0000\n"
+"PO-Revision-Date: 2026-12-07 11:11+0000\n"
 "Last-Translator: Massimo Pissarello <mapi68@gmail.com>\n"
 "Language-Team: Italian <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-gearsystem/it_it/>\n"
 "Language: it_it\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.8.1\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 msgctxt "Addon Summary"
 msgid "Sega - MS/GG/SG-1000 (Gearsystem)"
@@ -27,27 +27,27 @@ msgstr "Gearsystem è un emulatore open source, multipiattaforma, di Sega Master
 
 msgctxt "#30001"
 msgid "System (restart)"
-msgstr "Sistema (richiede riavvio)"
+msgstr "Sistema (riavvio richiesto)"
 
 msgctxt "#30002"
 msgid "Region (restart)"
-msgstr "Regione (richiede riavvio)"
+msgstr "Regione (riavvio richiesto)"
 
 msgctxt "#30003"
 msgid "Mapper (restart)"
-msgstr "Mappatore (richiede riavvio)"
+msgstr "Mappatore (riavvio richiesto)"
 
 msgctxt "#30004"
 msgid "Refresh Rate (restart)"
-msgstr "Frequenza di aggiornamento (richiede riavvio)"
+msgstr "Frequenza di aggiornamento (riavvio richiesto)"
 
 msgctxt "#30005"
 msgid "Master System BIOS (restart)"
-msgstr "BIOS Master System (richiede riavvio)"
+msgstr "BIOS Master System (riavvio richiesto)"
 
 msgctxt "#30006"
 msgid "Game Gear BIOS (restart)"
-msgstr "BIOS Game Gear (richiede riavvio))"
+msgstr "BIOS Game Gear (riavvio richiesto)"
 
 msgctxt "#30007"
 msgid "3D Glasses"
@@ -63,7 +63,7 @@ msgstr "Overscan"
 
 msgctxt "#30011"
 msgid "YM2413 (restart)"
-msgstr "YM2413 (richiede riavvio)"
+msgstr "YM2413 (riavvio richiesto)"
 
 msgctxt "#30012"
 msgid "Hide Left Bar (SMS only)"
@@ -75,7 +75,7 @@ msgstr "Proporzioni"
 
 msgctxt "#30014"
 msgid "Light Gun Input"
-msgstr "Ingresso pistola leggera"
+msgstr "Ingresso pistola ottica"
 
 msgctxt "#30015"
 msgid "Paddle Sensitivity"
@@ -115,339 +115,339 @@ msgstr "Nessun limite di sprite"
 
 msgctxt "#30024"
 msgid "System"
-msgstr ""
+msgstr "Sistema"
 
 msgctxt "#30025"
 msgid "Configure system type, region, mapper, refresh rate and BIOS settings."
-msgstr ""
+msgstr "Configura tipo di sistema, regione, mapper, frequenza di aggiornamento e impostazioni BIOS."
 
 msgctxt "#30026"
 msgid "Select the console type to emulate. 'Auto' automatically detects the appropriate system based on the loaded content."
-msgstr ""
+msgstr "Seleziona il tipo di console da emulare. 'Auto' rileva automaticamente il sistema appropriato in base al contenuto caricato."
 
 msgctxt "#30027"
 msgid "Select which region is emulated. 'Auto' automatically detects the appropriate region based on the loaded content."
-msgstr ""
+msgstr "Seleziona quale regione viene emulata. 'Auto' rileva automaticamente la regione appropriata in base al contenuto caricato."
 
 msgctxt "#30028"
 msgid "Select which mapper (memory bank controller) is emulated. 'Auto' automatically detects the appropriate mapper based on the loaded content. Only change this if a game does not work correctly with the default setting."
-msgstr ""
+msgstr "Seleziona quale mapper (memory bank controller) viene emulato. 'Auto' rileva automaticamente il mapper appropriato in base al contenuto caricato. Cambialo solo se un gioco non funziona correttamente con l'impostazione predefinita."
 
 msgctxt "#30029"
 msgid "Select which refresh rate will be used in emulation. 'Auto' selects the best refresh rate based on the loaded content."
-msgstr ""
+msgstr "Seleziona quale frequenza di aggiornamento usare nell'emulazione. 'Auto' seleziona la frequenza migliore in base al contenuto caricato."
 
 msgctxt "#30030"
 msgid "Enable or disable the Master System BIOS. For this to work, the 'bios.sms' file must exist in the frontend's system directory. When enabled it will execute as in original hardware, which may cause invalid ROMs to lock or fail to boot."
-msgstr ""
+msgstr "Abilita o disabilita il BIOS del Master System. Perché funzioni, il file 'BIOS.sms' deve esistere nella cartella di sistema del frontend. Se abilitato, viene eseguito come sull'hardware originale, il che può far bloccare o non avviare le ROM non valide."
 
 msgctxt "#30031"
 msgid "Enable or disable the Game Gear BIOS. For this to work, the 'bios.gg' file must exist in the frontend's system directory. When enabled it will execute as in original hardware, which may cause invalid ROMs to lock or fail to boot."
-msgstr ""
+msgstr "Abilita o disabilita il BIOS del Game Gear. Perché funzioni, il file 'BIOS.gg' deve esistere nella cartella di sistema del frontend. Se abilitato, viene eseguito come sull'hardware originale, il che può far bloccare o non avviare le ROM non valide."
 
 msgctxt "#30032"
 msgid "Video"
-msgstr ""
+msgstr "Video"
 
 msgctxt "#30033"
 msgid "Configure aspect ratio, overscan, left bar visibility, sprite limit and 3D glasses settings."
-msgstr ""
+msgstr "Configura proporzioni, overscan, visibilità della barra sinistra, limite degli sprite e impostazioni degli occhiali 3D."
 
 msgctxt "#30034"
 msgid "Select which aspect ratio will be presented by the core. '1:1 PAR' selects an aspect ratio that produces square pixels."
-msgstr ""
+msgstr "Seleziona quali proporzioni verranno presentate dal core. 'PAR 1:1' seleziona proporzioni che producono pixel quadrati."
 
 msgctxt "#30035"
 msgid "Select which overscan (borders) will be used in emulation. 'Top+Bottom' enables overscan for top and bottom only. 'Full' enables overscan for all sides with the specified width."
-msgstr ""
+msgstr "Seleziona quale overscan (bordi) usare nell'emulazione. 'Alto+basso' abilita l'overscan solo in alto e in basso. 'Completo' abilita l'overscan su tutti i lati con la larghezza specificata."
 
 msgctxt "#30036"
 msgid "Select when to hide the left column in Master System games. Some games use this column for scrolling artifacts. 'Auto' hides it only when a left bar is detected. 'Always' hides it unconditionally."
-msgstr ""
+msgstr "Seleziona quando nascondere la colonna sinistra nei giochi Master System. Alcuni giochi usano questa colonna per artefatti di scorrimento. 'Auto' la nasconde solo quando viene rilevata una barra a sinistra. 'Sempre' la nasconde incondizionatamente."
 
 msgctxt "#30037"
 msgid "Remove the per-line sprite limit. This reduces flickering but may cause glitches in certain games. It's best to keep this option disabled."
-msgstr ""
+msgstr "Rimuove il limite di sprite per riga. Riduce lo sfarfallio ma può causare glitch in alcuni giochi. È meglio lasciare questa opzione disabilitata."
 
 msgctxt "#30038"
 msgid "For games with 3D glasses support, select which eye to display. 'Both Eyes / OFF' is required for games without 3D support or to display both eyes simultaneously."
-msgstr ""
+msgstr "Per i giochi con supporto agli occhiali 3D, seleziona quale occhio mostrare. 'Entrambi gli occhi / OFF' è necessario per i giochi senza supporto 3D o per mostrare entrambi gli occhi contemporaneamente."
 
 msgctxt "#30039"
 msgid "Audio"
-msgstr ""
+msgstr "Audio"
 
 msgctxt "#30040"
 msgid "Configure FM sound chip settings."
-msgstr ""
+msgstr "Configura le impostazioni del chip audio FM."
 
 msgctxt "#30041"
 msgid "Enable or disable the YM2413 (OPLL) FM sound chip. 'Auto' enables the chip based on the loaded content. Some Master System games use this chip for enhanced music."
-msgstr ""
+msgstr "Abilita o disabilita il chip sonoro FM YM2413 (OPLL). 'Auto' abilita il chip in base al contenuto caricato. Alcuni giochi per Master System lo usano per una musica migliore."
 
 msgctxt "#30042"
 msgid "Set the volume of the PSG (SN76489). The value is a percentage from 0 to 200, where 100 is the default volume."
-msgstr ""
+msgstr "Imposta il volume del PSG (SN76489). Il valore è una percentuale da 0 a 200, dove 100 è il volume predefinito."
 
 msgctxt "#30043"
 msgid "Set the volume of the YM2413 (OPLL) FM sound chip. The value is a percentage from 0 to 200, where 100 is the default volume."
-msgstr ""
+msgstr "Imposta il volume del chip sonoro FM YM2413 (OPLL). Il valore è una percentuale da 0 a 200, dove 100 è il volume predefinito."
 
 msgctxt "#30044"
 msgid "Input"
-msgstr ""
+msgstr "Input"
 
 msgctxt "#30046"
 msgid "Allow pressing, quickly alternating, or holding both left and right (or up and down) directions at the same time. This may cause movement based glitches in certain games."
-msgstr ""
+msgstr "Consente di premere, alternare rapidamente o tenere premute contemporaneamente le direzioni sinistra e destra (o su e giù). Può causare glitch di movimento in alcuni giochi."
 
 msgctxt "#30047"
 msgid "Select which input method will be used for Light Phaser games. 'Light Gun' uses a mouse-controlled light gun input. 'Touchscreen' uses pointer-based touchscreen input."
-msgstr ""
+msgstr "Seleziona quale metodo di input usare per i giochi Light Phaser. 'Pistola ottica' usa un input da pistola ottica controllata dal mouse. 'Touchscreen' usa l'input touchscreen basato sul puntatore."
 
 msgctxt "#30048"
 msgid "Enable or disable the crosshair overlay for Light Phaser games."
-msgstr ""
+msgstr "Abilita o disabilita la sovrapposizione del mirino per i giochi Light Phaser."
 
 msgctxt "#30049"
 msgid "Select the shape of the crosshair overlay for Light Phaser games."
-msgstr ""
+msgstr "Seleziona la forma della sovrapposizione del mirino per i giochi Light Phaser."
 
 msgctxt "#30050"
 msgid "Select the color of the crosshair overlay for Light Phaser games."
-msgstr ""
+msgstr "Seleziona il colore della sovrapposizione del mirino per i giochi Light Phaser."
 
 msgctxt "#30051"
 msgid "Set the horizontal pixel offset of the crosshair for calibration purposes."
-msgstr ""
+msgstr "Imposta l'offset orizzontale in pixel del mirino a fini di calibrazione."
 
 msgctxt "#30052"
 msgid "Set the vertical pixel offset of the crosshair for calibration purposes."
-msgstr ""
+msgstr "Imposta l'offset verticale in pixel del mirino a fini di calibrazione."
 
 msgctxt "#30053"
 msgid "Set the sensitivity of the Paddle Control. Higher values result in faster paddle movement."
-msgstr ""
+msgstr "Imposta la sensibilità del Paddle Control. Valori più alti danno un movimento più rapido della racchetta."
 
 msgctxt "#30054"
 msgid "Master System / Mark III"
-msgstr ""
+msgstr "Master System / Mark III"
 
 msgctxt "#30055"
 msgid "Game Gear (2 ASIC)"
-msgstr ""
+msgstr "Game Gear (2 ASIC)"
 
 msgctxt "#30056"
 msgid "Game Gear (2 ASIC) SMS Mode"
-msgstr ""
+msgstr "Game Gear (2 ASIC) modalità SMS"
 
 msgctxt "#30057"
 msgid "Game Gear (1 ASIC)"
-msgstr ""
+msgstr "Game Gear (1 ASIC)"
 
 msgctxt "#30058"
 msgid "Game Gear (1 ASIC) SMS Mode"
-msgstr ""
+msgstr "Game Gear (1 ASIC) modalità SMS"
 
 msgctxt "#30059"
 msgid "SG-1000 / Multivision"
-msgstr ""
+msgstr "SG-1000 / Multivision"
 
 msgctxt "#30060"
 msgid "SG-1000 II"
-msgstr ""
+msgstr "SG-1000 II"
 
 msgctxt "#30061"
 msgid "Master System Japan"
-msgstr ""
+msgstr "Master System Giappone"
 
 msgctxt "#30062"
 msgid "Master System Export"
-msgstr ""
+msgstr "Master System Export"
 
 msgctxt "#30063"
 msgid "Game Gear Japan"
-msgstr ""
+msgstr "Game Gear Giappone"
 
 msgctxt "#30064"
 msgid "Game Gear Export"
-msgstr ""
+msgstr "Game Gear Export"
 
 msgctxt "#30065"
 msgid "Game Gear International"
-msgstr ""
+msgstr "Game Gear International"
 
 msgctxt "#30066"
 msgid "ROM"
-msgstr ""
+msgstr "ROM"
 
 msgctxt "#30067"
 msgid "SEGA"
-msgstr ""
+msgstr "SEGA"
 
 msgctxt "#30068"
 msgid "Codemasters"
-msgstr ""
+msgstr "Codemasters"
 
 msgctxt "#30069"
 msgid "Korean"
-msgstr ""
+msgstr "Coreano"
 
 msgctxt "#30070"
 msgid "SG-1000"
-msgstr ""
+msgstr "SG-1000"
 
 msgctxt "#30071"
 msgid "MSX"
-msgstr ""
+msgstr "MSX"
 
 msgctxt "#30072"
 msgid "Janggun"
-msgstr ""
+msgstr "Janggun"
 
 msgctxt "#30073"
 msgid "Korean 2000 XOR 1F"
-msgstr ""
+msgstr "Coreano 2000 XOR 1F"
 
 msgctxt "#30074"
 msgid "Korean MSX 32KB 2000"
-msgstr ""
+msgstr "MSX coreano 32KB 2000"
 
 msgctxt "#30075"
 msgid "Korean MSX SMS 8000"
-msgstr ""
+msgstr "MSX SMS coreano 8000"
 
 msgctxt "#30076"
 msgid "Korean SMS 32KB 2000"
-msgstr ""
+msgstr "SMS coreano 32KB 2000"
 
 msgctxt "#30077"
 msgid "Korean MSX 8KB 0300"
-msgstr ""
+msgstr "MSX coreano 8KB 0300"
 
 msgctxt "#30078"
 msgid "Korean 0000 XOR FF"
-msgstr ""
+msgstr "Coreano 0000 XOR FF"
 
 msgctxt "#30079"
 msgid "Korean FFFF HiCom"
-msgstr ""
+msgstr "Coreano FFFF HiCom"
 
 msgctxt "#30080"
 msgid "Korean FFFE"
-msgstr ""
+msgstr "Coreano FFFE"
 
 msgctxt "#30081"
 msgid "Korean BFFC"
-msgstr ""
+msgstr "Coreano BFFC"
 
 msgctxt "#30082"
 msgid "Korean FFF3 FFFC"
-msgstr ""
+msgstr "Coreano FFF3 FFFC"
 
 msgctxt "#30083"
 msgid "Korean MD FFF5"
-msgstr ""
+msgstr "Coreano MD FFF5"
 
 msgctxt "#30084"
 msgid "Korean MD FFF0"
-msgstr ""
+msgstr "Coreano MD FFF0"
 
 msgctxt "#30085"
 msgid "Jumbo Dahjee"
-msgstr ""
+msgstr "Jumbo Dahjee"
 
 msgctxt "#30086"
 msgid "EEPROM 93C46"
-msgstr ""
+msgstr "EEPROM 93C46"
 
 msgctxt "#30087"
 msgid "Multi 4PAK All Action"
-msgstr ""
+msgstr "Multi 4PAK All Action"
 
 msgctxt "#30088"
 msgid "Iratahack"
-msgstr ""
+msgstr "Iratahack"
 
 msgctxt "#30089"
 msgid "NTSC (60 Hz)"
-msgstr ""
+msgstr "NTSC (60 Hz)"
 
 msgctxt "#30090"
 msgid "PAL (50 Hz)"
-msgstr ""
+msgstr "PAL (50 Hz)"
 
 msgctxt "#30091"
 msgid "Top+Bottom"
-msgstr ""
+msgstr "Alto+basso"
 
 msgctxt "#30092"
 msgid "Full (284 width)"
-msgstr ""
+msgstr "Completo (larghezza 284)"
 
 msgctxt "#30093"
 msgid "Full (320 width)"
-msgstr ""
+msgstr "Completo (larghezza 320)"
 
 msgctxt "#30094"
 msgid "Configure controller behavior, light gun, paddle and Sports Pad settings."
-msgstr ""
+msgstr "Configura il comportamento del controller, pistola ottica, paddle e impostazioni dello Sports Pad."
 
 msgctxt "#30095"
 msgid "Sports Pad Sensitivity"
-msgstr ""
+msgstr "Sensibilità dello Sports Pad"
 
 msgctxt "#30096"
 msgid "Set the sensitivity of the Sports Pad. Higher values result in faster trackball movement."
-msgstr ""
+msgstr "Imposta la sensibilità dello Sports Pad. Valori più alti danno un movimento più rapido della trackball."
 
 msgctxt "#30097"
 msgid "Link Cable"
-msgstr ""
+msgstr "Cavo link"
 
 msgctxt "#30098"
 msgid "Configure Game Gear link cable emulation, screen layout and audio."
-msgstr ""
+msgstr "Configura l'emulazione del cavo link del Game Gear, il layout dello schermo e l'audio."
 
 msgctxt "#30099"
 msgid "Game Link Cable Enable (restart)"
-msgstr ""
+msgstr "Abilita il cavo Game Link (riavvio richiesto)"
 
 msgctxt "#30100"
 msgid "Run two linked Game Gear systems. Loading one ROM runs a separate copy on each screen; use the 2 Player Game Gear Link subsystem to load two different ROMs. Controller ports 1 and 2 control screens 1 and 2. Only native Game Gear mode supports linking; other systems run normally."
-msgstr ""
+msgstr "Esegue due sistemi Game Gear collegati. Caricando una ROM ne viene eseguita una copia separata su ciascuno schermo; usa il sottosistema Game Gear Link a 2 giocatori per caricare due ROM diverse. Le porte controller 1 e 2 controllano gli schermi 1 e 2. Solo la modalità Game Gear nativa supporta il collegamento; gli altri sistemi girano normalmente."
 
 msgctxt "#30101"
 msgid "Dual Screen Placement"
-msgstr ""
+msgstr "Posizione del doppio schermo"
 
 msgctxt "#30102"
 msgid "Arrange both screens horizontally or vertically."
-msgstr ""
+msgstr "Dispone i due schermi in orizzontale o in verticale."
 
 msgctxt "#30103"
 msgid "Dual Screen Switch"
-msgstr ""
+msgstr "Cambio del doppio schermo"
 
 msgctxt "#30104"
 msgid "Swap the positions of the two screens. Controller assignments, screen selection and audio selection still refer to the original screen numbers."
-msgstr ""
+msgstr "Scambia le posizioni dei due schermi. Assegnazione dei controller, selezione dello schermo e selezione dell'audio continuano a riferirsi ai numeri di schermo originali."
 
 msgctxt "#30105"
 msgid "Dual Screen Selection"
-msgstr ""
+msgstr "Selezione del doppio schermo"
 
 msgctxt "#30106"
 msgid "Display both screens or only the selected system. Both systems continue running."
-msgstr ""
+msgstr "Mostra entrambi gli schermi o solo il sistema selezionato. Entrambi i sistemi continuano a funzionare."
 
 msgctxt "#30107"
 msgid "Dual Screen Audio"
-msgstr ""
+msgstr "Audio a doppio schermo"
 
 msgctxt "#30108"
 msgid "Choose the system to hear, or mix both systems at half volume each."
-msgstr ""
+msgstr "Scegli il sistema da ascoltare, oppure mixa entrambi i sistemi a metà volume ciascuno."
 
 #~ msgctxt "#30000"
 #~ msgid "Settings"
