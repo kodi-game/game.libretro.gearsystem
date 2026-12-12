@@ -445,6 +445,18 @@ msgctxt "#30108"
 msgid "Choose the system to hear, or mix both systems at half volume each."
 msgstr "Vyberte systém, jehož zvuk chcete poslouchat, nebo smíchejte zvuk obou systémů, každého s poloviční hlasitostí."
 
+msgctxt "#30109"
+msgid "For games with 3D glasses support, select which eye to display. 'Both Eyes / OFF' is required for games without 3D support or to display both eyes simultaneously. 'Side by Side' outputs both eyes next to each other for VR headsets, XR glasses and 3D displays: 'Full' keeps the aspect ratio of each eye, 'Half' squeezes both eyes into the aspect ratio of one. 'Anaglyph' outputs both eyes for red/cyan glasses. Games that are not using the 3D glasses are shown on both eyes."
+msgstr ""
+
+msgctxt "#30110"
+msgid "3D Glasses Swap Eyes"
+msgstr ""
+
+msgctxt "#30111"
+msgid "Swap the left and right eyes in the 3D glasses modes."
+msgstr ""
+
 #~ msgctxt "#30038"
 #~ msgid "For games with 3D glasses support, select which eye to display. 'Both Eyes / OFF' is required for games without 3D support or to display both eyes simultaneously."
 #~ msgstr "U her s podporou 3D brýlí vyberte, které oko zobrazit. U her bez podpory 3D nebo pro současné zobrazení obou očí je nutné „Obě oči / VYPNUTO“."

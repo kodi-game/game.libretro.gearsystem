@@ -193,6 +193,10 @@ msgctxt "#30044"
 msgid "Input"
 msgstr "Inmatning"
 
+msgctxt "#30045"
+msgid "Configure controller behavior, light gun and paddle settings."
+msgstr ""
+
 msgctxt "#30046"
 msgid "Allow pressing, quickly alternating, or holding both left and right (or up and down) directions at the same time. This may cause movement based glitches in certain games."
 msgstr "Tillåt att båda riktningarna vänster och höger, eller upp och ned, trycks, växlas snabbt eller hålls inne samtidigt. Det kan orsaka rörelsebaserade fel i vissa spel."
@@ -444,6 +448,18 @@ msgstr "Ljud för dubbla skärmar"
 msgctxt "#30108"
 msgid "Choose the system to hear, or mix both systems at half volume each."
 msgstr "Välj systemet som ska höras eller mixa båda systemen med halva volymen vardera."
+
+msgctxt "#30109"
+msgid "For games with 3D glasses support, select which eye to display. 'Both Eyes / OFF' is required for games without 3D support or to display both eyes simultaneously. 'Side by Side' outputs both eyes next to each other for VR headsets, XR glasses and 3D displays: 'Full' keeps the aspect ratio of each eye, 'Half' squeezes both eyes into the aspect ratio of one. 'Anaglyph' outputs both eyes for red/cyan glasses. Games that are not using the 3D glasses are shown on both eyes."
+msgstr ""
+
+msgctxt "#30110"
+msgid "3D Glasses Swap Eyes"
+msgstr ""
+
+msgctxt "#30111"
+msgid "Swap the left and right eyes in the 3D glasses modes."
+msgstr ""
 
 #~ msgctxt "#30038"
 #~ msgid "For games with 3D glasses support, select which eye to display. 'Both Eyes / OFF' is required for games without 3D support or to display both eyes simultaneously."
