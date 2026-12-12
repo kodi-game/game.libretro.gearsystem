@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.gearsystem\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2023-03-25 03:22i\n"
-"PO-Revision-Date: 2026-12-07 11:11+0000\n"
+"PO-Revision-Date: 2026-12-12 16:18+0000\n"
 "Last-Translator: Massimo Pissarello <mapi68@gmail.com>\n"
 "Language-Team: Italian <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-gearsystem/it_it/>\n"
 "Language: it_it\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.12.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "Sega - MS/GG/SG-1000 (Gearsystem)"
@@ -91,23 +91,23 @@ msgstr "Volume FM"
 
 msgctxt "#30018"
 msgid "Light Gun Crosshair"
-msgstr "Mirino pistola leggera"
+msgstr "Mirino pistola ottica"
 
 msgctxt "#30019"
 msgid "Light Gun Crosshair Shape"
-msgstr "Forma del mirino pistola leggera"
+msgstr "Forma del mirino pistola ottica"
 
 msgctxt "#30020"
 msgid "Light Gun Crosshair Color"
-msgstr "Colore del mirino pistola leggera"
+msgstr "Colore del mirino pistola ottica"
 
 msgctxt "#30021"
 msgid "Light Gun Crosshair Offset X"
-msgstr "Offset X del mirino pistola leggera"
+msgstr "Offset X del mirino pistola ottica"
 
 msgctxt "#30022"
 msgid "Light Gun Crosshair Offset Y"
-msgstr "Offset Y del mirino pistola leggera"
+msgstr "Offset Y del mirino pistola ottica"
 
 msgctxt "#30023"
 msgid "No Sprite Limit"
@@ -139,11 +139,11 @@ msgstr "Seleziona quale frequenza di aggiornamento usare nell'emulazione. 'Auto'
 
 msgctxt "#30030"
 msgid "Enable or disable the Master System BIOS. For this to work, the 'bios.sms' file must exist in the frontend's system directory. When enabled it will execute as in original hardware, which may cause invalid ROMs to lock or fail to boot."
-msgstr "Abilita o disabilita il BIOS del Master System. Perché funzioni, il file 'BIOS.sms' deve esistere nella cartella di sistema del frontend. Se abilitato, viene eseguito come sull'hardware originale, il che può far bloccare o non avviare le ROM non valide."
+msgstr "Abilita o disabilita il BIOS del Master System. Perché funzioni, il file 'bios.sms' deve esistere nella cartella di sistema del frontend. Se abilitato, viene eseguito come sull'hardware originale, il che può far bloccare o non avviare le ROM non valide."
 
 msgctxt "#30031"
 msgid "Enable or disable the Game Gear BIOS. For this to work, the 'bios.gg' file must exist in the frontend's system directory. When enabled it will execute as in original hardware, which may cause invalid ROMs to lock or fail to boot."
-msgstr "Abilita o disabilita il BIOS del Game Gear. Perché funzioni, il file 'BIOS.gg' deve esistere nella cartella di sistema del frontend. Se abilitato, viene eseguito come sull'hardware originale, il che può far bloccare o non avviare le ROM non valide."
+msgstr "Abilita o disabilita il BIOS del Game Gear. Perché funzioni, il file 'bios.gg' deve esistere nella cartella di sistema del frontend. Se abilitato, viene eseguito come sull'hardware originale, il che può far bloccare o non avviare le ROM non valide."
 
 msgctxt "#30032"
 msgid "Video"
@@ -195,7 +195,7 @@ msgstr "Input"
 
 msgctxt "#30045"
 msgid "Configure controller behavior, light gun and paddle settings."
-msgstr ""
+msgstr "Configura il comportamento del controller e le impostazioni di pistola ottica e paddle."
 
 msgctxt "#30046"
 msgid "Allow pressing, quickly alternating, or holding both left and right (or up and down) directions at the same time. This may cause movement based glitches in certain games."
@@ -451,15 +451,15 @@ msgstr "Scegli il sistema da ascoltare, oppure mixa entrambi i sistemi a metà v
 
 msgctxt "#30109"
 msgid "For games with 3D glasses support, select which eye to display. 'Both Eyes / OFF' is required for games without 3D support or to display both eyes simultaneously. 'Side by Side' outputs both eyes next to each other for VR headsets, XR glasses and 3D displays: 'Full' keeps the aspect ratio of each eye, 'Half' squeezes both eyes into the aspect ratio of one. 'Anaglyph' outputs both eyes for red/cyan glasses. Games that are not using the 3D glasses are shown on both eyes."
-msgstr ""
+msgstr "Per i giochi con supporto agli occhiali 3D, seleziona quale occhio mostrare. 'Both Eyes / OFF' è richiesto per i giochi senza supporto 3D o per mostrare entrambi gli occhi contemporaneamente. 'Side by Side' emette entrambi gli occhi uno accanto all'altro per visori VR, occhiali XR e display 3D: 'Full' mantiene le proporzioni di ciascun occhio, 'Half' comprime entrambi gli occhi nelle proporzioni di uno. 'Anaglyph' emette entrambi gli occhi per occhiali rosso/ciano. I giochi che non usano gli occhiali 3D vengono mostrati su entrambi gli occhi."
 
 msgctxt "#30110"
 msgid "3D Glasses Swap Eyes"
-msgstr ""
+msgstr "Occhiali 3D: scambia gli occhi"
 
 msgctxt "#30111"
 msgid "Swap the left and right eyes in the 3D glasses modes."
-msgstr ""
+msgstr "Scambia l'occhio sinistro e il destro nelle modalità degli occhiali 3D."
 
 #~ msgctxt "#30038"
 #~ msgid "For games with 3D glasses support, select which eye to display. 'Both Eyes / OFF' is required for games without 3D support or to display both eyes simultaneously."
