@@ -155,7 +155,7 @@
 					</constraints>
 					<control type="list" format="string" />
 				</setting>
-				<setting id="gearsystem_glasses" type="string" label="30007" help="30038">
+				<setting id="gearsystem_glasses" type="string" label="30007" help="30109">
 					<level>0</level>
 					<default>Both Eyes / OFF</default>
 					<constraints>
@@ -163,6 +163,20 @@
 							<option>Both Eyes / OFF</option>
 							<option>Left Eye</option>
 							<option>Right Eye</option>
+							<option>Side by Side (Full)</option>
+							<option>Side by Side (Half)</option>
+							<option>Anaglyph (Red/Cyan)</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="gearsystem_glasses_swap" type="string" label="30110" help="30111">
+					<level>0</level>
+					<default>Disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">Disabled</option>
+							<option label="305">Enabled</option>
 						</options>
 					</constraints>
 					<control type="list" format="string" />

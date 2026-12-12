@@ -169,10 +169,6 @@ msgctxt "#30037"
 msgid "Remove the per-line sprite limit. This reduces flickering but may cause glitches in certain games. It's best to keep this option disabled."
 msgstr "Odstraní limit spritů na řádek. Tím se omezí blikání, ale v některých hrách to může způsobit chyby. Nejlepší je ponechat tuto volbu vypnutou."
 
-msgctxt "#30038"
-msgid "For games with 3D glasses support, select which eye to display. 'Both Eyes / OFF' is required for games without 3D support or to display both eyes simultaneously."
-msgstr "U her s podporou 3D brýlí vyberte, které oko zobrazit. U her bez podpory 3D nebo pro současné zobrazení obou očí je nutné „Obě oči / VYPNUTO“."
-
 msgctxt "#30039"
 msgid "Audio"
 msgstr "Audio"
@@ -448,6 +444,10 @@ msgstr "Zvuk dvou obrazovek"
 msgctxt "#30108"
 msgid "Choose the system to hear, or mix both systems at half volume each."
 msgstr "Vyberte systém, jehož zvuk chcete poslouchat, nebo smíchejte zvuk obou systémů, každého s poloviční hlasitostí."
+
+#~ msgctxt "#30038"
+#~ msgid "For games with 3D glasses support, select which eye to display. 'Both Eyes / OFF' is required for games without 3D support or to display both eyes simultaneously."
+#~ msgstr "U her s podporou 3D brýlí vyberte, které oko zobrazit. U her bez podpory 3D nebo pro současné zobrazení obou očí je nutné „Obě oči / VYPNUTO“."
 
 #~ msgctxt "#30045"
 #~ msgid "Configure controller behavior, light gun and paddle settings."

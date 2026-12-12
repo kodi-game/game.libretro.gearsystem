@@ -6,7 +6,7 @@ Gearsystem is an open source, cross-platform, Sega Master System / Game Gear / S
 
 ### License
 
-GPLv3
+GPL-3.0-or-later
 
 ### Icon
 

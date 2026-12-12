@@ -169,10 +169,6 @@ msgctxt "#30037"
 msgid "Remove the per-line sprite limit. This reduces flickering but may cause glitches in certain games. It's best to keep this option disabled."
 msgstr "Снять ограничение спрайтов на строку. Это уменьшает мерцание, но может вызвать сбои в некоторых играх. Лучше оставить эту опцию отключённой."
 
-msgctxt "#30038"
-msgid "For games with 3D glasses support, select which eye to display. 'Both Eyes / OFF' is required for games without 3D support or to display both eyes simultaneously."
-msgstr "Для игр с поддержкой 3D-очков выберите, какой глаз отображать. «Оба глаза / ОТКЛ» требуется для игр без поддержки 3D или для одновременного отображения обоих глаз."
-
 msgctxt "#30039"
 msgid "Audio"
 msgstr "Аудио"
@@ -448,6 +444,10 @@ msgstr "Звук двух экранов"
 msgctxt "#30108"
 msgid "Choose the system to hear, or mix both systems at half volume each."
 msgstr "Выберите систему для прослушивания или смешайте обе системы с половинной громкостью каждой."
+
+#~ msgctxt "#30038"
+#~ msgid "For games with 3D glasses support, select which eye to display. 'Both Eyes / OFF' is required for games without 3D support or to display both eyes simultaneously."
+#~ msgstr "Для игр с поддержкой 3D-очков выберите, какой глаз отображать. «Оба глаза / ОТКЛ» требуется для игр без поддержки 3D или для одновременного отображения обоих глаз."
 
 #~ msgctxt "#30045"
 #~ msgid "Configure controller behavior, light gun and paddle settings."

@@ -169,10 +169,6 @@ msgctxt "#30037"
 msgid "Remove the per-line sprite limit. This reduces flickering but may cause glitches in certain games. It's best to keep this option disabled."
 msgstr "Rimuove il limite di sprite per riga. Riduce lo sfarfallio ma può causare glitch in alcuni giochi. È meglio lasciare questa opzione disabilitata."
 
-msgctxt "#30038"
-msgid "For games with 3D glasses support, select which eye to display. 'Both Eyes / OFF' is required for games without 3D support or to display both eyes simultaneously."
-msgstr "Per i giochi con supporto agli occhiali 3D, seleziona quale occhio mostrare. 'Entrambi gli occhi / OFF' è necessario per i giochi senza supporto 3D o per mostrare entrambi gli occhi contemporaneamente."
-
 msgctxt "#30039"
 msgid "Audio"
 msgstr "Audio"
@@ -448,6 +444,10 @@ msgstr "Audio a doppio schermo"
 msgctxt "#30108"
 msgid "Choose the system to hear, or mix both systems at half volume each."
 msgstr "Scegli il sistema da ascoltare, oppure mixa entrambi i sistemi a metà volume ciascuno."
+
+#~ msgctxt "#30038"
+#~ msgid "For games with 3D glasses support, select which eye to display. 'Both Eyes / OFF' is required for games without 3D support or to display both eyes simultaneously."
+#~ msgstr "Per i giochi con supporto agli occhiali 3D, seleziona quale occhio mostrare. 'Entrambi gli occhi / OFF' è necessario per i giochi senza supporto 3D o per mostrare entrambi gli occhi contemporaneamente."
 
 #~ msgctxt "#30000"
 #~ msgid "Settings"

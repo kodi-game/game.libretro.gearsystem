@@ -1,1 +1,1 @@
-gearsystem https://github.com/drhelius/Gearsystem/archive/4b3b1b266e536848ab23b8733f783ae17f0126a6.tar.gz
+gearsystem https://github.com/drhelius/Gearsystem/archive/21141fc4090efe932a2dcd51c53f473c0bcb6e64.tar.gz

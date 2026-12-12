@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <addon id="game.libretro.gearsystem"
 		name="Sega - MS/GG/SG-1000 (Gearsystem)"
-		version="3.9.25.41"
+		version="3.9.27.42"
 		provider-name="Nacho Sanchez">
 	<requires>
 		<import addon="game.libretro" version="1.0.0"/>
@@ -17,7 +17,7 @@
 		<savestate_features>deterministic</savestate_features>
 	</extension>
 	<extension point="xbmc.addon.metadata">
-		<license>GPLv3</license>
+		<license>GPL-3.0-or-later</license>
 		<platform>@PLATFORM@</platform>
 		<source>https://github.com/kodi-game/game.libretro.gearsystem</source>
 		<summary lang="cs_CZ">Sega - MS/GG/SG-1000 (Gearsystem)</summary>
